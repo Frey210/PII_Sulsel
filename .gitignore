@@ -1,0 +1,27 @@
+# Secrets / private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.openai/
+# Local tools / temporary artifacts
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+backup/
+backups/
+private/
+# Dokumen perencanaan internal tetap lokal; remote ini public.
+/AGENT.md
+/AGENTS.md
+/ARCHITECTURE.md
+/DESIGN.md
+/PRD.md
+/TASK.md
+/README.md
